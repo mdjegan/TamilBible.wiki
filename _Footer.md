@@ -26,5 +26,5 @@ Quick Links
 STAY
 IN
 TOUCH
-© tamilbibleverse - 2024 -2025       [Website built by Banish.J ](https://www.banish.in/)    [☎ +91-9444414229 ](tel:+919444414229)   [Website Designed by Jegan.M](https://www.youtube.com/jegan/)
+© tamilbibleverse - 2024 -2025       [Website built by Banish.J ](https://www.banish.in/)    [☎ +91-9444414229 ](tel:+919444414229)   [Website Designed by Jegan.M](https://www.jegan.me/)
 [Privacy Policy](https://www.tamilbibleverse.com/privacy_policy)
